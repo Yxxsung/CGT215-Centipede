@@ -22,4 +22,41 @@
   <ItemGroup>
     <None Include="packages.config" />
   </ItemGroup>
+  <ItemGroup>
+    <Image Include="..\..\..\..\Downloads\Centipede-master (1)\Centipede-master\bulletsprite.png">
+      <Filter>Source Files</Filter>
+    </Image>
+    <Image Include="..\..\..\..\Downloads\Centipede-master (1)\Centipede-master\centipedeBody-sprite.png">
+      <Filter>Source Files</Filter>
+    </Image>
+    <Image Include="..\..\..\..\Downloads\Centipede-master (1)\Centipede-master\centipedeHead-sprite.png">
+      <Filter>Source Files</Filter>
+    </Image>
+    <Image Include="..\..\..\..\Downloads\Centipede-master (1)\Centipede-master\centipede-sprite.png">
+      <Filter>Source Files</Filter>
+    </Image>
+    <Image Include="..\..\..\..\Downloads\Centipede-master (1)\Centipede-master\HeroSpriteSheet.png">
+      <Filter>Source Files</Filter>
+    </Image>
+    <Image Include="..\..\..\..\Downloads\Centipede-master (1)\Centipede-master\mushroomSprite.png">
+      <Filter>Source Files</Filter>
+    </Image>
+  </ItemGroup>
+  <ItemGroup>
+    <Media Include="..\..\..\..\Downloads\Centipede-master (1)\Centipede-master\gunshot.mp3">
+      <Filter>Source Files</Filter>
+    </Media>
+    <Media Include="..\..\..\..\Downloads\Centipede-master (1)\Centipede-master\hit-flesh.mp3">
+      <Filter>Source Files</Filter>
+    </Media>
+    <Media Include="..\..\..\..\Downloads\Centipede-master (1)\Centipede-master\punch.mp3">
+      <Filter>Source Files</Filter>
+    </Media>
+    <Media Include="..\..\..\..\Downloads\Centipede-master (1)\Centipede-master\retroarcademusic.mp3">
+      <Filter>Source Files</Filter>
+    </Media>
+    <Media Include="..\..\..\..\Downloads\Centipede-master (1)\Centipede-master\retroarcademusic2.mp3">
+      <Filter>Source Files</Filter>
+    </Media>
+  </ItemGroup>
 </Project>

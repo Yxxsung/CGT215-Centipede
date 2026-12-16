@@ -130,6 +130,21 @@
   <ItemGroup>
     <None Include="packages.config" />
   </ItemGroup>
+  <ItemGroup>
+    <Image Include="..\..\..\..\Downloads\Centipede-master (1)\Centipede-master\bulletsprite.png" />
+    <Image Include="..\..\..\..\Downloads\Centipede-master (1)\Centipede-master\centipede-sprite.png" />
+    <Image Include="..\..\..\..\Downloads\Centipede-master (1)\Centipede-master\centipedeBody-sprite.png" />
+    <Image Include="..\..\..\..\Downloads\Centipede-master (1)\Centipede-master\centipedeHead-sprite.png" />
+    <Image Include="..\..\..\..\Downloads\Centipede-master (1)\Centipede-master\HeroSpriteSheet.png" />
+    <Image Include="..\..\..\..\Downloads\Centipede-master (1)\Centipede-master\mushroomSprite.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Media Include="..\..\..\..\Downloads\Centipede-master (1)\Centipede-master\gunshot.mp3" />
+    <Media Include="..\..\..\..\Downloads\Centipede-master (1)\Centipede-master\hit-flesh.mp3" />
+    <Media Include="..\..\..\..\Downloads\Centipede-master (1)\Centipede-master\punch.mp3" />
+    <Media Include="..\..\..\..\Downloads\Centipede-master (1)\Centipede-master\retroarcademusic.mp3" />
+    <Media Include="..\..\..\..\Downloads\Centipede-master (1)\Centipede-master\retroarcademusic2.mp3" />
+  </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
     <Import Project="..\packages\SFML_VS2019.1.0.0\build\SFML_VS2019.targets" Condition="Exists('..\packages\SFML_VS2019.1.0.0\build\SFML_VS2019.targets')" />

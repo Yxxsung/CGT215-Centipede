@@ -25,6 +25,8 @@ int main()
     //Create the window the game will run in- dont worry about gravity you shouldn't need it
     RenderWindow window(VideoMode(1200, 1100), "Centipede");
 
+
+    //the following texture and if sections assign a texture and print a statement if it can't load
     Texture bulletSprite;
     if (!bulletSprite.loadFromFile("bulletsprite"))
     {
@@ -33,7 +35,16 @@ int main()
     }
 
     Texture heroSprite;
-    if (!heroSprite.loadFromFile(""))
+    if (!heroSprite.loadFromFile("HeroSpriteSheet.png"))
+    {
+        cout << "Error: Could not load texture" << endl;
+    }
+
+    Texture centiSprite;
+    if (!centiSprite.loadFromFile("centipedeBody-sprite.png"))
+    {
+        cout << "Error: Could not load texture" << endl;
+    }
 
     //create your sprite and assign the texture to it
     Sprite bullet(bulletSprite);
