@@ -14,7 +14,14 @@ using namespace sfp; //sfphysics
 
 //Universal Variables
 SoundBuffer bulletBuffer;
+SoundBuffer hitBuffer;
+SoundBuffer punchBuffer;
+SoundBuffer arcadeBuffer;
+
 Sound bulletSound;
+Sound hitSound;
+Sound punchSound;
+Sound arcadeMusic;
 
 
 //class Bullet()
@@ -40,19 +47,38 @@ int main()
         cout << "Error: Could not load texture" << endl;
     }
 
+    Texture centiBSprite;
+    if (!centiBSprite.loadFromFile("centipedeBody-sprite.png"))
+    {
+        cout << "Error: Could not load texture" << endl;
+    }
+
+    Texture centiHSprite;
+    if (!centiHSprite.loadFromFile("centipedeHead-sprite.png"))
+    {
+        cout << "Error: Could not load texture" << endl;
+    }
+
     Texture centiSprite;
-    if (!centiSprite.loadFromFile("centipedeBody-sprite.png"))
+    if (!centiSprite.loadFromFile("centipede-sprite.png"))
     {
         cout << "Error: Could not load texture" << endl;
     }
 
     //create your sprite and assign the texture to it
     Sprite bullet(bulletSprite);
+    Sprite hero(heroSprite);
+    Sprite centiHead(centiHSprite);
+    Sprite centiBody(centiBSprite);
+    Sprite centipede(centiSprite);
+
 
     // The buffer holds the raw audio file
     if (!bulletBuffer.loadFromFile("gunshot.mp3")) {
         cout << "Error: SoundFile for 'gunshot' Failed to Load" << endl;
     }
+
+    if (!hitbuffer.loadfromfile("hit-flesh.mp3"))
 
     //pair the buffer with the sound
     bulletSound.setBuffer(bulletBuffer);
