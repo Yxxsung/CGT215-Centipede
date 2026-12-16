@@ -73,12 +73,22 @@ int main()
     Sprite centipede(centiSprite);
 
 
-    // The buffer holds the raw audio file
+    // The buffer holds the raw audio file and the error statement runs if it wont load
     if (!bulletBuffer.loadFromFile("gunshot.mp3")) {
         cout << "Error: SoundFile for 'gunshot' Failed to Load" << endl;
     }
 
-    if (!hitbuffer.loadfromfile("hit-flesh.mp3"))
+    if (!hitBuffer.loadFromFile("hit-flesh.mp3")) {
+        cout << "Error: SoundFile for 'hit' failed to load" << endl;
+    }
+
+    if (!punchBuffer.loadFromFile("punch.mp3")) {
+        cout << "Error: SoundFile for 'punch' failed to load" << endl;
+    }
+
+    if (!arcadeBuffer.loadFromFile("retroarcademusic.mp3")) {
+        cout << "Error: SoundFile for 'arcade music' failed to load" << endl;
+    }
 
     //pair the buffer with the sound
     bulletSound.setBuffer(bulletBuffer);
