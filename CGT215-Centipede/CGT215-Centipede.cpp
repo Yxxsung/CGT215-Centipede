@@ -6,12 +6,15 @@
 #include <iostream>
 #include <SFPhysics.h>
 #include <SFML/Graphics.hpp>
+#include <SFML/Audio.hpp>
 
 using namespace std; //standard
 using namespace sf; //sfml graphics
 using namespace sfp; //sfphysics
 
 //Universal Variables
+SoundBuffer bulletBuffer;
+Sound bulletSound;
 
 
 //class Bullet()
@@ -29,11 +32,21 @@ int main()
         return -1;
     }
 
+    Texture heroSprite;
+    if (!heroSprite.loadFromFile(""))
+
     //create your sprite and assign the texture to it
     Sprite bullet(bulletSprite);
 
-    
+    // The buffer holds the raw audio file
+    if (!bulletBuffer.loadFromFile("gunshot.mp3")) {
+        cout << "Error: SoundFile for 'gunshot' Failed to Load" << endl;
+    }
 
+    //pair the buffer with the sound
+    bulletSound.setBuffer(bulletBuffer);
+    //play the sound. duh, lol
+    bulletSound.play();
 
 
 }
