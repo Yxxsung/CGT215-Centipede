@@ -1,7 +1,6 @@
 // Sophia Alexander
 // CGT215
 // Final Project - Centipede
-// Last Check: Lines 1-19 work
 
 #include <iostream>
 #include <SFPhysics.h>
@@ -92,8 +91,13 @@ int main()
 
     //pair the buffer with the sound
     bulletSound.setBuffer(bulletBuffer);
-    //play the sound. duh, lol
-    bulletSound.play();
+
+    hitSound.setBuffer(hitBuffer);
+
+    punchSound.setBuffer(punchBuffer);
+
+    arcadeMusic.setBuffer(arcadeBuffer);
+
 
 
 }
